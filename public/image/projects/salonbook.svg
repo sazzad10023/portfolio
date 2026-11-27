@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset="0.52" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#A21CAF"/>
+    </linearGradient>
+    <linearGradient id="banner" x1="400" y1="276" x2="1032" y2="396" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBCFE8"/>
+      <stop offset="1" stop-color="#F0ABFC"/>
+    </linearGradient>
+    <linearGradient id="service1" x1="400" y1="420" x2="590" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDA4AF"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="service2" x1="620" y1="420" x2="810" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="service3" x1="840" y1="420" x2="1030" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5D0FE"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <filter id="shadow" x="60" y="40" width="1080" height="720" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="26" stdDeviation="30" flood-color="#701A75" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="90" cy="110" r="250" fill="#FCE7F3" opacity="0.25"/>
+  <circle cx="1130" cy="720" r="280" fill="#F0ABFC" opacity="0.22"/>
+
+  <g filter="url(#shadow)">
+    <rect x="120" y="100" width="960" height="600" rx="30" fill="#FFFFFF"/>
+    <rect x="120" y="100" width="960" height="64" rx="30" fill="#FDF2F8"/>
+    <rect x="120" y="132" width="960" height="32" fill="#FDF2F8"/>
+    <circle cx="155" cy="132" r="7" fill="#F472B6"/>
+    <circle cx="179" cy="132" r="7" fill="#F9A8D4"/>
+    <circle cx="203" cy="132" r="7" fill="#34D399"/>
+    <rect x="238" y="120" width="270" height="24" rx="12" fill="#FBCFE8"/>
+    <text x="252" y="138" fill="#9D174D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">SalonBook</text>
+    <rect x="888" y="118" width="148" height="28" rx="14" fill="#FCE7F3"/>
+    <text x="906" y="137" fill="#BE185D" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700">Customer dashboard</text>
+
+    <rect x="150" y="190" width="220" height="480" rx="22" fill="#FDF2F8"/>
+    <rect x="170" y="214" width="180" height="42" rx="14" fill="#EC4899"/>
+    <circle cx="192" cy="235" r="8" fill="#FFFFFF"/>
+    <path d="M188 239l8-8M186 234h12" stroke="#EC4899" stroke-width="2" stroke-linecap="round"/>
+    <text x="210" y="240" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Book a service</text>
+    <rect x="170" y="280" width="12" height="12" rx="3" fill="#F9A8D4"/>
+    <text x="192" y="292" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="13">My appointments</text>
+    <rect x="170" y="328" width="12" height="12" rx="3" fill="#F9A8D4"/>
+    <text x="192" y="340" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="13">Services</text>
+    <rect x="170" y="376" width="12" height="12" rx="3" fill="#F9A8D4"/>
+    <text x="192" y="388" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="13">Payments</text>
+    <rect x="170" y="424" width="12" height="12" rx="3" fill="#F9A8D4"/>
+    <text x="192" y="436" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="13">Profile</text>
+    <circle cx="186" cy="620" r="18" fill="#FBCFE8"/>
+    <circle cx="186" cy="614" r="6" fill="#DB2777"/>
+    <path d="M174 630c2-7 7-10 12-10s10 3 12 10" fill="#DB2777"/>
+    <rect x="214" y="612" width="96" height="9" rx="4.5" fill="#F9A8D4"/>
+    <rect x="214" y="628" width="64" height="8" rx="4" fill="#FBCFE8"/>
+
+    <text x="400" y="226" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Book your next visit</text>
+    <text x="400" y="252" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="15">Hair · Skin · Nails · Spa</text>
+    <rect x="400" y="276" width="632" height="120" rx="20" fill="url(#banner)"/>
+    <text x="428" y="316" fill="#9D174D" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1">UPCOMING APPOINTMENT</text>
+    <text x="428" y="354" fill="#831843" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Haircut &amp; styling</text>
+    <text x="428" y="378" fill="#BE185D" font-family="Arial, Helvetica, sans-serif" font-size="14">Tomorrow · 10:30 AM · Confirmed</text>
+    <rect x="864" y="330" width="138" height="40" rx="13" fill="#FFFFFF"/>
+    <text x="888" y="355" fill="#DB2777" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Manage</text>
+
+    <g>
+      <rect x="400" y="420" width="190" height="180" rx="18" fill="#FDF2F8"/>
+      <rect x="400" y="420" width="190" height="122" rx="18" fill="url(#service1)"/>
+      <text x="420" y="572" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Hair care</text>
+      <text x="420" y="588" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">12 services</text>
+    </g>
+    <g>
+      <rect x="620" y="420" width="190" height="180" rx="18" fill="#FDF2F8"/>
+      <rect x="620" y="420" width="190" height="122" rx="18" fill="url(#service2)"/>
+      <text x="640" y="572" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Skin &amp; facial</text>
+      <text x="640" y="588" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">9 services</text>
+    </g>
+    <g>
+      <rect x="840" y="420" width="190" height="180" rx="18" fill="#FDF2F8"/>
+      <rect x="840" y="420" width="190" height="122" rx="18" fill="url(#service3)"/>
+      <text x="860" y="572" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Nails &amp; spa</text>
+      <text x="860" y="588" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">8 services</text>
+    </g>
+
+    <rect x="400" y="620" width="632" height="50" rx="16" fill="#F8FAFC"/>
+    <circle cx="426" cy="645" r="10" fill="#FBCFE8"/>
+    <text x="448" y="650" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Pending bookings</text>
+    <rect x="600" y="638" width="70" height="14" rx="7" fill="#FCE7F3"/>
+    <text x="616" y="649" fill="#BE185D" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700">2 to review</text>
+    <rect x="900" y="636" width="108" height="18" rx="9" fill="#EC4899"/>
+    <text x="918" y="649" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700">View all</text>
+  </g>
+
+  <text x="600" y="758" text-anchor="middle" fill="#FFF7ED" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="7">SALONBOOK</text>
+</svg>

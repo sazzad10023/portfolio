@@ -213,6 +213,55 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "salonbook",
+    title: "SalonBook",
+    category: "Booking Platform",
+    year: "2026",
+    tagline:
+      "A salon service booking platform with customer and admin dashboards.",
+    description: [
+      "SalonBook lets customers explore salon services, view service details, book appointments, and manage or cancel pending bookings from a customer dashboard. An admin dashboard handles services, appointments, users, and payment status with role-based access control.",
+      "The client is built with Next.js, React, TypeScript, Tailwind CSS, and Shadcn UI, using Better Auth for authentication. The server is a Node.js and Express API backed by MongoDB, with JWT authentication.",
+    ],
+    image: "/image/projects/salonbook.svg",
+    imageAlt: "SalonBook service booking dashboard preview",
+    gradient: "from-pink-400 via-fuchsia-500 to-purple-600",
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Better Auth",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "JWT",
+    ],
+    liveUrl: "https://salon-book-phi.vercel.app",
+    githubUrl: "https://github.com/sazzad10023/SalonBook",
+    role: "Full-stack developer",
+    timeline: "2026",
+    highlights: [
+      "Service catalog with details and a guided appointment booking flow.",
+      "Customer dashboard for viewing and cancelling pending appointments.",
+      "Admin dashboard for services, appointments, users, and payment status.",
+      "Role-based access control with Better Auth on the client and JWT on the API.",
+      "Separate client and server projects installed with pnpm and configured through environment variables.",
+    ],
+    challenges: [
+      "Keeping appointment states consistent across customer bookings, admin updates, and payment status changes.",
+      "Coordinating authentication between the Next.js client using Better Auth and the Express API using JWT.",
+      "Designing dashboards that stay clear while exposing different controls to customers and admins.",
+    ],
+    improvements: [
+      "Add real-time availability and automatic conflict prevention for time slots.",
+      "Integrate an online payment gateway with automated receipts.",
+      "Add staff schedules, service duration buffers, and calendar sync.",
+      "Include customer reviews and appointment reminders by email or SMS.",
+    ],
+  },
+  {
     slug: "studiospace",
     title: "StudioSpace",
     category: "Full-Stack Platform",
@@ -389,48 +438,6 @@ export const projects: Project[] = [
       "Connect live weather and soil-health data sources.",
       "Add region-specific models and explainability for each recommendation.",
       "Deploy the trained model behind a lightweight API.",
-    ],
-  },
-  {
-    slug: "zombie-survival-game",
-    title: "Zombie Survival Game",
-    category: "Game Development",
-    year: "2025",
-    tagline:
-      "A Java Swing survival game built around reusable object-oriented design patterns.",
-    description: [
-      "Zombie Survival Game is a 2D survival game built in Java with Swing. The player moves through a hostile environment, avoids or fights enemies, and collects health packs while the game loop keeps rendering and updating the world.",
-      "The project was also an exercise in software design. Factories, prototypes, adapters, and strategy objects separate creation, movement, sound, and input so that new enemy and movement types can be added without rewriting the core loop.",
-    ],
-    image: "/image/projects/zombie-survival-game.svg",
-    imageAlt: "Zombie Survival Game interface preview",
-    gradient: "from-slate-700 via-emerald-700 to-lime-600",
-    tech: [
-      "Java",
-      "Java Swing",
-      "Object-Oriented Programming",
-      "Design Patterns",
-    ],
-    githubUrl:
-      "https://github.com/sazzad10023/Zombie-Survival-Game",
-    role: "Game developer",
-    timeline: "2025",
-    highlights: [
-      "Real-time Swing game loop with keyboard input and collision handling.",
-      "Enemy spawning through factories and prototype-based creation.",
-      "Swappable movement strategies for chasing and random behavior.",
-      "Adapter-based sound and input layers that keep game logic decoupled.",
-    ],
-    challenges: [
-      "Keeping the game loop stable while rendering, updating, and handling input on the Swing event thread.",
-      "Designing collision and health logic that stays predictable as multiple enemies and bullets are active.",
-      "Applying design patterns without over-engineering the small codebase.",
-    ],
-    improvements: [
-      "Add sprite-based animation and a richer visual style.",
-      "Introduce multiple levels, weapons, and enemy types.",
-      "Add a save system and a proper pause/menu flow.",
-      "Experiment with a lightweight multiplayer mode.",
     ],
   },
   {

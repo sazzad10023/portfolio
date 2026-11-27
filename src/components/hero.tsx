@@ -1,11 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { profile } from "@/data/portfolio";
-import {
-  ArrowRightIcon,
-  MapPinIcon,
-  SparklesIcon,
-} from "./icons";
+import { ArrowRightIcon } from "./icons";
 import { ResumeButton } from "./resume-button";
 import { SocialLinks } from "./social-links";
 
