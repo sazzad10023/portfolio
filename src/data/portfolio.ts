@@ -78,6 +78,8 @@ export type SkillIconName =
   | "nodejs"
   | "express"
   | "mongodb"
+  | "mongoose"
+  | "django"
   | "api"
   | "betterauth"
   | "php"
@@ -129,6 +131,8 @@ export const skillGroups: SkillGroup[] = [
       { name: "Node.js", level: 82, label: "Proficient", icon: "nodejs" },
       { name: "Express.js", level: 80, label: "Proficient", icon: "express" },
       { name: "MongoDB", level: 82, label: "Proficient", icon: "mongodb" },
+      { name: "Mongoose", level: 80, label: "Proficient", icon: "mongoose" },
+      { name: "Django", level: 78, label: "Proficient", icon: "django" },
       { name: "REST APIs", level: 86, label: "Advanced", icon: "api" },
       { name: "Better Auth", level: 78, label: "Proficient", icon: "betterauth" },
       // 

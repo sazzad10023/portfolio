@@ -453,6 +453,22 @@ export function JupyterIcon(props: IconProps) {
   );
 }
 
+export function MongooseIcon(props: IconProps) {
+  return (
+    <BrandIcon {...props}>
+      <path d="M12 1.5c.7 2.2 2.4 3.9 4.6 4.6C18.8 6.8 20.5 8.5 21 11c.6 3.2-1 6.4-3.8 8.1-1.8 1.1-4 1.4-6.2 1.4v-4.1c1.4 0 2.8-.3 3.9-1 1.5-.9 2.3-2.6 2-4.3-.3-1.6-1.4-2.8-2.9-3.3C12.6 7.4 11.4 6.3 10.7 4.9 10.1 6.3 8.9 7.4 7.5 7.8 6 8.3 4.9 9.5 4.6 11.1c-.3 1.7.5 3.4 2 4.3 1.1.7 2.5 1 3.9 1v4.1c-2.2 0-4.4-.3-6.2-1.4C1.5 17.4-.1 14.2.5 11c.5-2.5 2.2-4.2 4.4-4.9 2.2-.7 3.9-2.4 4.6-4.6h2.5Z" />
+    </BrandIcon>
+  );
+}
+
+export function DjangoIcon(props: IconProps) {
+  return (
+    <BrandIcon {...props}>
+      <path d="M4.5 2.5h6.2c5 0 8.8 3.9 8.8 9.5s-3.8 9.5-8.8 9.5H4.5v-19Zm4.2 4v11h1.8c2.7 0 4.6-2.2 4.6-5.5s-1.9-5.5-4.6-5.5H8.7Z" />
+    </BrandIcon>
+  );
+}
+
 export const techIcons = {
   api: ApiIcon,
   github: GithubIcon,
@@ -466,6 +482,8 @@ export const techIcons = {
   nodejs: NodejsIcon,
   express: ExpressIcon,
   mongodb: MongodbIcon,
+  mongoose: MongooseIcon,
+  django: DjangoIcon,
   betterauth: BetterauthIcon,
   php: PhpIcon,
   mysql: MysqlIcon,
